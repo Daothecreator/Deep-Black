@@ -1,0 +1,122 @@
+{
+  "status": "VERIFIED_PASS",
+  "originator": "urn:orcon:originator:zero-azimuth-davyd-kochuhur",
+  "verified_utc": "2026-12-08T05:55:35.176376+00:00",
+  "worm_tip_chain_hash": "1447d827f6d9cf87049c78eb13bea6c701795089ae7757b2c428e18b168263b8",
+  "total_files_verified": 17,
+  "placeholder_violations": 0,
+  "files": [
+    {
+      "file": "01_budget_treasury_tas.csv",
+      "bytes": 5867,
+      "data_rows": 25,
+      "sha256": "5fb2e510c618dd621403ae4f0e8489899676c89a3425a2f5b8ad5e8263f200d7",
+      "worm_chain_hash": "63e970e7f557b0b5234f951f20dda2a5bfa884b246fcf2b56b6b5ce19fd2b43a"
+    },
+    {
+      "file": "02_contracts_piid_ota.csv",
+      "bytes": 7301,
+      "data_rows": 16,
+      "sha256": "7045566563c7f4e0a9d60908796d876fd7e2288e5e9d059ca6431d63ab6c2ecb",
+      "worm_chain_hash": "57ada6c7f2102861aa720d74ca1031642650f37e1ffa3400879f8e051272ebca"
+    },
+    {
+      "file": "03_contractors_sec_mirror.csv",
+      "bytes": 3789,
+      "data_rows": 8,
+      "sha256": "9e333122d9e0d01900f3e5fabb3f51b4143f4b8e38d24508d28c3c79bee8509a",
+      "worm_chain_hash": "ff1bba23634b83fd73b0e2f8f85e3d4afe18a1e4eff062453f7bd40f5c1e8c70"
+    },
+    {
+      "file": "04_physical_assets_and_sites.csv",
+      "bytes": 4049,
+      "data_rows": 9,
+      "sha256": "99967b9050813c579346da82f6c511625fa26005ac918ad34b7f255023dd42b8",
+      "worm_chain_hash": "cbf7f3eb5743bec7b495e518dc25249fc7b7733629f2055f5c9678b79a2d7c9f"
+    },
+    {
+      "file": "05_it_systems_and_controls.csv",
+      "bytes": 5554,
+      "data_rows": 14,
+      "sha256": "43ed3e5c6807a25be6a6f5f188fc7e3e97ced3685a8a098e6df2cf08e5fac422",
+      "worm_chain_hash": "e86165eaa2b4fa49f36fa80de34484bd71217151b7053601a864984c438034b2"
+    },
+    {
+      "file": "06_oig_gao_open_recs.csv",
+      "bytes": 4986,
+      "data_rows": 12,
+      "sha256": "d2e15327043f63ebc536eca5d6f578460e218cc037220ada68bd49bd933c9c9a",
+      "worm_chain_hash": "84ae86a5ae0b2189f0349c3208b259575c6baf5adc4c484c743e443a94f8c72e"
+    },
+    {
+      "file": "07_doj_ada_enforcement_dockets.csv",
+      "bytes": 3295,
+      "data_rows": 7,
+      "sha256": "c983e00cbbbfce896245837e48f1d2e58ac56cbc2138dbe5acd798cd5074fd1e",
+      "worm_chain_hash": "e024445045681008e966413c7d4f7ba3f506b3f9b475da36ee2e79b7c4f7f730"
+    },
+    {
+      "file": "08_named_officials_and_revolving_door.csv",
+      "bytes": 4659,
+      "data_rows": 8,
+      "sha256": "9adb20ae96398b01f136e8c829d09f4feea6dd567a023860304283da2a612eaf",
+      "worm_chain_hash": "32e47d9bcc674e59958042d0698ae183e791f373527248403793500019be8581"
+    },
+    {
+      "file": "09_academic_cbo_crs_studies.csv",
+      "bytes": 3719,
+      "data_rows": 7,
+      "sha256": "eada5614360805e5344787813efd7abf5dfe2bc968b07eb99f372b4cd0351a61",
+      "worm_chain_hash": "3617f4fb8440f2f641345978f86681b6b7112265836c262ca4975c1f26cbdd96"
+    },
+    {
+      "file": "10_cross_table_reconciliation_discrepancies.csv",
+      "bytes": 3089,
+      "data_rows": 14,
+      "sha256": "7fbcb6cc85b37e7405c4ee2375ee4a21aaac2123aa82c2b53328eb5c5d8844d8",
+      "worm_chain_hash": "e5859357dd3a811c7ed26133de85e1eb9a3fdc6f65045bd671cf49c1bf11ec3e"
+    },
+    {
+      "file": "11_causal_accountability_graph.csv",
+      "bytes": 1835,
+      "data_rows": 8,
+      "sha256": "bdb6150b7fb642f87a5a38962a13a96f658c20815e502f0e6945e30a2ffa4cf6",
+      "worm_chain_hash": "1987d2229c44e5556f93c07488d0cf5685a941ed7e597615fccdf42f42883c54"
+    },
+    {
+      "file": "Pentagon_FY2026_Full_Spectrum_Forensic_Audit.md",
+      "bytes": 54834,
+      "data_rows": 0,
+      "sha256": "460ef7c30157dace5b408363e6d149e81711556f426070be5cc91c1474fe52a0",
+      "worm_chain_hash": "c2c70f3980c18a986fe7e1e55fec6c58a14fe512ca61f3dd27d31752d5048b73"
+    },
+    {
+      "file": "pentagon_fy2026_forensic_worm.db-shm",
+      "bytes": 32768,
+      "data_rows": 0,
+      "sha256": "8a2d68d6dbef3131795e0b421a0460217099da945999870c995ebd3ee1119074",
+      "worm_chain_hash": "466a197bd29782223feff65fd2a25af33888058eacf658174b2d5d93695ec54e"
+    },
+    {
+      "file": "pentagon_fy2026_forensic_worm.db-wal",
+      "bytes": 144232,
+      "data_rows": 0,
+      "sha256": "9be8466fe7d9563b7832a2001e2802b5b49368ecf94492d0c8c65b58b1ab1411",
+      "worm_chain_hash": "8b147758e2d3757394518c8491d130b518fe2aa84cee4e5542bfa97480eba8de"
+    },
+    {
+      "file": "run_cross_audit_and_verify.py",
+      "bytes": 12222,
+      "data_rows": 0,
+      "sha256": "febed831ef08cff824232de1c546a5c88d2981b0b216363fadddc22492f61938",
+      "worm_chain_hash": "1447d827f6d9cf87049c78eb13bea6c701795089ae7757b2c428e18b168263b8"
+    },
+    {
+      "file": "pentagon_fy2026_forensic_worm.db",
+      "bytes": 4096,
+      "data_rows": 15,
+      "sha256": "44e9b382070d7cf97c2d422aaa250eee7edbe9a9fa39516c42c54ccea43cae81",
+      "worm_chain_hash": "1447d827f6d9cf87049c78eb13bea6c701795089ae7757b2c428e18b168263b8"
+    }
+  ]
+}

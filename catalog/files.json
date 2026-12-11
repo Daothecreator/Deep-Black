@@ -931,6 +931,12 @@
     "corpus_id": 8
   },
   {
+    "path": "Forensic audit.pdf",
+    "bytes": 2376654,
+    "sha256": "cea06ca55ae4da5dbdfef5d0f54a6c01d58e6481415cacec1e65556626bf9c72",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Forensic%20audit.pdf"
+  },
+  {
     "path": "Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf",
     "bytes": 1002074,
     "sha256": "d2c60ba8708eb9648165eafc0df575b534d5ca1602acb8203ec0b305f1ca0af5",
@@ -1245,6 +1251,18 @@
     "sha256": "6740f0f5e36039c31eca872158234876941ea47a117bc71ee507602d5b128f46",
     "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/followthemoney_entities.jsonl",
     "records": 207
+  },
+  {
+    "path": "forensic_archive_en_2026.zip",
+    "bytes": 486812,
+    "sha256": "83fbd2d16a4126e17fe6e309606126dedc1789ec25d83b905d868b4cd970b0bd",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/forensic_archive_en_2026.zip"
+  },
+  {
+    "path": "forensic_archive_ru_2026.zip",
+    "bytes": 494229,
+    "sha256": "18be394a745615747b31dba05ccb8f3470a6ce9bd1e6f8b20b3fe171381b8ef3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/forensic_archive_ru_2026.zip"
   },
   {
     "path": "gao_27_108941_tables.json",

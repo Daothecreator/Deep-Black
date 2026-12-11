@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Deep Black",
+  "url": "https://github.com/Daothecreator/Deep-Black",
+  "identifier": "https://github.com/Daothecreator/Deep-Black",
+  "description": "Governance, financial infrastructure and oversight dossiers with page-level references, structured relationships and two reproducible FY2026 Agency 097 audit datasets.",
+  "creator": {
+    "@type": "Person",
+    "name": "Davyd Kochuhur",
+    "alternateName": "Zero Azimuth",
+    "@id": "https://orcid.org/0009-0001-2102-3821"
+  },
+  "license": "https://github.com/Daothecreator/Deep-Black/blob/main/LICENSE",
+  "inLanguage": [
+    "en",
+    "ru"
+  ],
+  "keywords": [
+    "public finance",
+    "oversight",
+    "clearing",
+    "corporate governance",
+    "biosecurity governance",
+    "audit reconciliation"
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "catalog/files.json",
+      "contentUrl": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/catalog/files.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "catalog/checks.json",
+      "contentUrl": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/catalog/checks.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "corpus_triplets.jsonl",
+      "contentUrl": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/corpus_triplets.jsonl",
+      "encodingFormat": "application/x-ndjson"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "followthemoney_entities.jsonl",
+      "contentUrl": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/followthemoney_entities.jsonl",
+      "encodingFormat": "application/x-ndjson"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "dow_fy2026_audit_complete.zip",
+      "contentUrl": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/dow_fy2026_audit_complete.zip",
+      "encodingFormat": "application/zip"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Pentagon_FY2026_Full_Spectrum_Forensic_Audit_Package.zip",
+      "contentUrl": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Pentagon_FY2026_Full_Spectrum_Forensic_Audit_Package.zip",
+      "encodingFormat": "application/zip"
+    }
+  ]
+}

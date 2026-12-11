@@ -1,0 +1,1427 @@
+[
+  {
+    "path": ".github/workflows/catalog.yml",
+    "bytes": 1094,
+    "sha256": "57d1cf837084f919f0a99fef5c0ff04caaa9d992833f21e71641d4cc0116b9ee",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/.github/workflows/catalog.yml"
+  },
+  {
+    "path": ".github/workflows/codeql.yml",
+    "bytes": 4670,
+    "sha256": "0234e7283a14e9ae30d7f2332427b8fb6e1dbd55056128e551174da186b69c4e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/.github/workflows/codeql.yml"
+  },
+  {
+    "path": "00_MASTER_SYSTEMIC_SYNTHESIS.md",
+    "bytes": 26775,
+    "sha256": "7bd272d76bc32a8ec00c8d9467488a7ca008712cdb6fa9330d0bac370bfc9e1c",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/00_MASTER_SYSTEMIC_SYNTHESIS.md"
+  },
+  {
+    "path": "01_budget_treasury_tas.csv",
+    "bytes": 3697,
+    "sha256": "e27ae17a00dd74a3865d0e6b43ad1de99077eab4359bb80f4713669cb3dc8050",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/01_budget_treasury_tas.csv",
+    "columns": [
+      "tas_id",
+      "agency_identifier",
+      "main_account_code",
+      "sub_account_code",
+      "account_title",
+      "appropriation_category",
+      "public_law_authority",
+      "budgetary_resources_usd",
+      "obligated_amount_usd",
+      "fbwt_balance_usd",
+      "gtas_discrepancy_usd",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 9
+  },
+  {
+    "path": "01_full.md",
+    "bytes": 103407,
+    "sha256": "63694b6b513fb58cf9ab3424bb5c35b617c3f4767209ff0abbbe99b8b6bae436",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/01_full.md",
+    "corpus_id": 1
+  },
+  {
+    "path": "01_sovereign_governance_causal_data_room.md",
+    "bytes": 11025,
+    "sha256": "1600bbd34ac1080139a3289356ecd1b05b4c62f972e9496564441b44543dc92e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/01_sovereign_governance_causal_data_room.md",
+    "corpus_id": 1
+  },
+  {
+    "path": "02_alphabet_global_ecosystem_antitrust.md",
+    "bytes": 11685,
+    "sha256": "159be67d573e73ff7bb8121e28e262b95a4426cb3b1a16335749ae6a712cad96",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/02_alphabet_global_ecosystem_antitrust.md",
+    "corpus_id": 2
+  },
+  {
+    "path": "02_contracts_piid_ota.csv",
+    "bytes": 7301,
+    "sha256": "7045566563c7f4e0a9d60908796d876fd7e2288e5e9d059ca6431d63ab6c2ecb",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/02_contracts_piid_ota.csv",
+    "columns": [
+      "piid",
+      "mod_number",
+      "award_type",
+      "authority_statute",
+      "program_name",
+      "contracting_office",
+      "prime_contractor",
+      "cage_code",
+      "uei",
+      "obligated_usd",
+      "ceiling_usd",
+      "award_date",
+      "completion_date",
+      "pricing_type",
+      "overrun_or_defect_usd",
+      "mirror_source_url"
+    ],
+    "records": 16
+  },
+  {
+    "path": "02_full.md",
+    "bytes": 65280,
+    "sha256": "bb2cc87590b04e27d542e8fff70749a233b788562e42d9db9285e3b6afb4be7f",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/02_full.md",
+    "corpus_id": 2
+  },
+  {
+    "path": "02_icfr_material_weaknesses.csv",
+    "bytes": 7841,
+    "sha256": "465cc84511587ef569cf129505d8775751c0df9a0a901b431674b2e4b4e6f04a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/02_icfr_material_weaknesses.csv",
+    "columns": [
+      "mw_id",
+      "tas_id",
+      "mw_number",
+      "mw_title",
+      "jtf_audit_alignment",
+      "reported_line_balance_usd",
+      "affected_exposure_usd",
+      "affected_exposure_pct",
+      "status_fy2026",
+      "affected_components",
+      "root_cause_summary",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 14
+  },
+  {
+    "path": "03_contractors_sec_mirror.csv",
+    "bytes": 3789,
+    "sha256": "9e333122d9e0d01900f3e5fabb3f51b4143f4b8e38d24508d28c3c79bee8509a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/03_contractors_sec_mirror.csv",
+    "columns": [
+      "cage_code",
+      "uei",
+      "cik",
+      "legal_name",
+      "fy2025_2026_gov_revenue_usd",
+      "total_backlog_usd",
+      "unbilled_receivables_usd",
+      "progress_payments_usd",
+      "classified_restricted_disclosure",
+      "gpipc_custody_status",
+      "dcma_property_system_status",
+      "sec_filing_url"
+    ],
+    "records": 8
+  },
+  {
+    "path": "03_cross_border_payment_systems_audit.md",
+    "bytes": 4857,
+    "sha256": "781ec006af911d53d0c7e07948585e3c28b3714860e9d38eaaf54ce0878eef07",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/03_cross_border_payment_systems_audit.md",
+    "corpus_id": 3
+  },
+  {
+    "path": "03_full.md",
+    "bytes": 63011,
+    "sha256": "daaa78fa332f1640a9beb8b4d93a4f84a411b6aa84cf773175f5e8d900343f50",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/03_full.md",
+    "corpus_id": 3
+  },
+  {
+    "path": "03_tangible_assets_property.csv",
+    "bytes": 2825,
+    "sha256": "00b68d85e899b8b514e7e7e2dc0f28390a1fd952744c0735e0715ec74afa753a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/03_tangible_assets_property.csv",
+    "columns": [
+      "asset_record_id",
+      "tas_id",
+      "mw_id",
+      "asset_class",
+      "accounting_standard",
+      "reported_balance_usd",
+      "at_risk_balance_usd",
+      "at_risk_pct",
+      "valuation_status",
+      "custodian_components",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 6
+  },
+  {
+    "path": "04_doge_infrastructure_telemetry_audit.md",
+    "bytes": 12307,
+    "sha256": "bc586121a1340559abb9468133face4c7bbfe88ac63fa7fc733c9cfc1ca20130",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/04_doge_infrastructure_telemetry_audit.md",
+    "corpus_id": 4
+  },
+  {
+    "path": "04_full.md",
+    "bytes": 126630,
+    "sha256": "009ed13f4afaca989acea439c47f04d7ec01e6f3bc0848793f0cca5dd407ed73",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/04_full.md",
+    "corpus_id": 4
+  },
+  {
+    "path": "04_it_systems_ffmia_compliance.csv",
+    "bytes": 3364,
+    "sha256": "b970c0d174ba86ce85a5965c18e9d43813fb5206b876f874d481bd10eff7e9ea",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/04_it_systems_ffmia_compliance.csv",
+    "columns": [
+      "system_id",
+      "tas_id",
+      "mw_id",
+      "system_name",
+      "ffmia_status",
+      "ffmia_indicator_ref",
+      "fmcf_bie_rule",
+      "nist_sp800_53_gap",
+      "system_count_affected",
+      "remediation_owner",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 6
+  },
+  {
+    "path": "04_physical_assets_and_sites.csv",
+    "bytes": 4049,
+    "sha256": "99967b9050813c579346da82f6c511625fa26005ac918ad34b7f255023dd42b8",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/04_physical_assets_and_sites.csv",
+    "columns": [
+      "site_or_pool_id",
+      "asset_category",
+      "accounting_standard",
+      "custodian_component",
+      "contractor_custodian",
+      "facility_count_or_location",
+      "declared_book_value_usd",
+      "verified_physical_value_usd",
+      "unsubstantiated_or_missing_usd",
+      "missing_unit_count",
+      "lost_or_unrecorded_detail",
+      "source_report_id"
+    ],
+    "records": 9
+  },
+  {
+    "path": "05_davos_within_davos_wallenberg.md",
+    "bytes": 11123,
+    "sha256": "045b2312ea09b47f4d3e699a7e07fda8d33594f275dbaa4dc22626a278f74903",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/05_davos_within_davos_wallenberg.md",
+    "corpus_id": 5
+  },
+  {
+    "path": "05_full.md",
+    "bytes": 79252,
+    "sha256": "fefc4acf27412b2618b4e4ad1dd911d9d12b12ef20d6f55ad8cd4b9b3abd2129",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/05_full.md",
+    "corpus_id": 5
+  },
+  {
+    "path": "05_it_systems_and_controls.csv",
+    "bytes": 5554,
+    "sha256": "43ed3e5c6807a25be6a6f5f188fc7e3e97ced3685a8a098e6df2cf08e5fac422",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/05_it_systems_and_controls.csv",
+    "columns": [
+      "system_id",
+      "system_acronym",
+      "system_full_name",
+      "owner_component",
+      "system_category",
+      "code_age_or_architecture",
+      "ffmia_status",
+      "fisma_defect_type",
+      "feeds_war_data_platform",
+      "dfas_soc1_defect",
+      "ussgl_compliant",
+      "source_report_id"
+    ],
+    "records": 14
+  },
+  {
+    "path": "05_procurement_contracts_ai.csv",
+    "bytes": 2484,
+    "sha256": "3e8e3582feb4d4b64aac8d5e7527abf2f35e224b617043bb615debf13204ce80",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/05_procurement_contracts_ai.csv",
+    "columns": [
+      "contract_audit_id",
+      "tas_id",
+      "mw_id",
+      "system_id",
+      "program_or_contract_name",
+      "contracting_entity",
+      "obligated_or_lifecycle_usd",
+      "unlinked_award_count",
+      "ai_or_audit_scope",
+      "completion_horizon",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 5
+  },
+  {
+    "path": "06_enewetak_43_nuclear_detonations.md",
+    "bytes": 5915,
+    "sha256": "ffc884c1ae60663a6e0284fd9d4f6353b8b1cc8b742e21cdd8d750cfdf18eb60",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/06_enewetak_43_nuclear_detonations.md",
+    "corpus_id": 6
+  },
+  {
+    "path": "06_full.md",
+    "bytes": 53419,
+    "sha256": "eff97a87503a3132f717d16bde05ad2dde8a2c15897ae66ffb5324def29e072b",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/06_full.md",
+    "corpus_id": 6
+  },
+  {
+    "path": "06_off_balance_sheet_distortions.csv",
+    "bytes": 3208,
+    "sha256": "0c7d6458d58a5cd014ff96d12fa57071cbe4511ffbad403aa482f03ead976e43",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/06_off_balance_sheet_distortions.csv",
+    "columns": [
+      "distortion_id",
+      "tas_id",
+      "mw_id",
+      "distortion_category",
+      "accounting_standard",
+      "quantified_amount_usd",
+      "direction_of_misstatement",
+      "affected_statement",
+      "description",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 6
+  },
+  {
+    "path": "06_oig_gao_open_recs.csv",
+    "bytes": 4986,
+    "sha256": "d2e15327043f63ebc536eca5d6f578460e218cc037220ada68bd49bd933c9c9a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/06_oig_gao_open_recs.csv",
+    "columns": [
+      "rec_id",
+      "oversight_body",
+      "report_number",
+      "issue_date",
+      "target_component",
+      "target_official_role",
+      "finding_category",
+      "monetary_impact_usd",
+      "implementation_status",
+      "days_or_years_open",
+      "source_url"
+    ],
+    "records": 12
+  },
+  {
+    "path": "07_doj_ada_enforcement_dockets.csv",
+    "bytes": 3295,
+    "sha256": "c983e00cbbbfce896245837e48f1d2e58ac56cbc2138dbe5acd798cd5074fd1e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/07_doj_ada_enforcement_dockets.csv",
+    "columns": [
+      "docket_id",
+      "enforcement_or_legal_body",
+      "case_or_violation_title",
+      "statute_violated",
+      "respondent_entity_or_component",
+      "cage_code",
+      "piid",
+      "direct_overcharge_or_violation_usd",
+      "settlement_or_recovery_usd",
+      "filing_or_settlement_date",
+      "disposition_status",
+      "source_url"
+    ],
+    "records": 7
+  },
+  {
+    "path": "07_full.md",
+    "bytes": 72607,
+    "sha256": "1f38bbd286c2d17e84232886c5a833d0de86f6c78f3ae523c624a061098b13c6",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/07_full.md",
+    "corpus_id": 7
+  },
+  {
+    "path": "07_statutory_violations_oversight.csv",
+    "bytes": 3781,
+    "sha256": "f65e3458c8e9919d2a48e232dda526f80f5c2b289c6d0b45fdbf842d189bf1b2",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/07_statutory_violations_oversight.csv",
+    "columns": [
+      "violation_id",
+      "tas_id",
+      "mw_id",
+      "statute_or_directive",
+      "public_law_ref",
+      "violation_type",
+      "quantified_amount_usd",
+      "case_or_requirement_count",
+      "agency_response",
+      "oversight_body",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 8
+  },
+  {
+    "path": "07_us_constitution_forensic_audit.md",
+    "bytes": 4176,
+    "sha256": "2545543e4a517ef8883282cb07d67cde8d8d1a90f084c9fa261f36a535212152",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/07_us_constitution_forensic_audit.md",
+    "corpus_id": 7
+  },
+  {
+    "path": "08_forensic_infrastructure_corporate_audit.md",
+    "bytes": 9557,
+    "sha256": "dd3072bce9cd513d669c4d34c36b2a784519d239e0649ac1c95ad55d931012d9",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/08_forensic_infrastructure_corporate_audit.md",
+    "corpus_id": 8
+  },
+  {
+    "path": "08_full.md",
+    "bytes": 57455,
+    "sha256": "495ade37b82fb334b88f4f7ba656a7ecd785141ea513517bb06bd8a1bc6a482e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/08_full.md",
+    "corpus_id": 8
+  },
+  {
+    "path": "08_journal_voucher_adjustments.csv",
+    "bytes": 2796,
+    "sha256": "48196d6b689545147f0aa44a3f369ed1f3914646244396d9b684646805b3af6a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/08_journal_voucher_adjustments.csv",
+    "columns": [
+      "jv_audit_id",
+      "tas_id",
+      "mw_id",
+      "system_id",
+      "adjustment_category",
+      "fiscal_quarter",
+      "entry_count",
+      "adjustment_amount_usd",
+      "indicator_or_feeder_code",
+      "responsible_entity",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 6
+  },
+  {
+    "path": "08_named_officials_and_revolving_door.csv",
+    "bytes": 4659,
+    "sha256": "9adb20ae96398b01f136e8c829d09f4feea6dd567a023860304283da2a612eaf",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/08_named_officials_and_revolving_door.csv",
+    "columns": [
+      "person_id",
+      "full_name",
+      "official_title",
+      "organization",
+      "prior_or_subsequent_entity",
+      "revolving_door_link",
+      "action_or_document_signed",
+      "action_date",
+      "affected_funds_or_systems_usd",
+      "accountability_outcome",
+      "source_url"
+    ],
+    "records": 8
+  },
+  {
+    "path": "09_academic_cbo_crs_studies.csv",
+    "bytes": 3719,
+    "sha256": "eada5614360805e5344787813efd7abf5dfe2bc968b07eb99f372b4cd0351a61",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/09_academic_cbo_crs_studies.csv",
+    "columns": [
+      "study_id",
+      "authors",
+      "institution",
+      "publication_title",
+      "publication_date",
+      "doi_or_report_number",
+      "audit_blind_spot_addressed",
+      "quantified_off_book_cost_usd",
+      "methodology_and_primary_data",
+      "canonical_url"
+    ],
+    "records": 7
+  },
+  {
+    "path": "09_component_audit_opinions.csv",
+    "bytes": 5842,
+    "sha256": "aa210dffcbca320f5cfc01fc0ba60fedc77534c99b1b551ade1647d8e1482fe9",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/09_component_audit_opinions.csv",
+    "columns": [
+      "component_opinion_id",
+      "tas_id",
+      "component_name",
+      "reporting_tier",
+      "fy2026_opinion_status",
+      "expected_issuance_date",
+      "reported_scope_note",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 13
+  },
+  {
+    "path": "09_full.md",
+    "bytes": 74872,
+    "sha256": "69d52f2d7b2af548e20c0f607033f865397225161b9b1dfc755078ab726c04bb",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/09_full.md",
+    "corpus_id": 9
+  },
+  {
+    "path": "09_gang_of_eight_and_g7_statutory_dossier.md",
+    "bytes": 11257,
+    "sha256": "1ef1c2bcb1a6e797e9a08202f18a122705c6e05ee5a27180d1ceac278a9b275e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/09_gang_of_eight_and_g7_statutory_dossier.md",
+    "corpus_id": 9
+  },
+  {
+    "path": "10_cross_table_reconciliation_discrepancies.csv",
+    "bytes": 3089,
+    "sha256": "7fbcb6cc85b37e7405c4ee2375ee4a21aaac2123aa82c2b53328eb5c5d8844d8",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/10_cross_table_reconciliation_discrepancies.csv",
+    "columns": [
+      "discrepancy_id",
+      "left_table_key",
+      "right_table_key",
+      "domain",
+      "declared_usd",
+      "mirror_or_verified_usd",
+      "exact_delta_usd",
+      "classification",
+      "primary_evidence_chain"
+    ],
+    "records": 14
+  },
+  {
+    "path": "10_full.md",
+    "bytes": 101152,
+    "sha256": "d1be2b169d829d3c5e57fb02577e3b8e40bbc6b336aed350349e6302eac92b3d",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/10_full.md",
+    "corpus_id": 10
+  },
+  {
+    "path": "10_genocide_historical_dynamics.md",
+    "bytes": 4709,
+    "sha256": "f8641ad007bc162c65b06007c25d2426076513f430f95580b0d5cacd57f122b4",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/10_genocide_historical_dynamics.md",
+    "corpus_id": 10
+  },
+  {
+    "path": "10_remediation_cap_milestones.csv",
+    "bytes": 3885,
+    "sha256": "edcf3c0b8736ab1b9f0b514af4c0bf72ac0b8585e3ff8d4497fb53a247ec704d",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/10_remediation_cap_milestones.csv",
+    "columns": [
+      "cap_id",
+      "mw_id",
+      "violation_id",
+      "component_opinion_id",
+      "milestone_title",
+      "lead_authority",
+      "target_date",
+      "current_status",
+      "verification_criterion",
+      "source_citation",
+      "source_url"
+    ],
+    "records": 9
+  },
+  {
+    "path": "11_causal_accountability_graph.csv",
+    "bytes": 6680,
+    "sha256": "3e3be00784b62799cbb79e9c79e326e4173613365ab401d52450474c604c4839",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/11_causal_accountability_graph.csv",
+    "columns": [
+      "edge_id",
+      "source_node_id",
+      "source_table",
+      "target_node_id",
+      "target_table",
+      "causal_relation",
+      "quantified_impact_usd",
+      "evidence_citation",
+      "source_url"
+    ],
+    "records": 17
+  },
+  {
+    "path": "11_full.md",
+    "bytes": 98768,
+    "sha256": "f34db6d1dda515590b19a83db9d558801662a1ab77c1dea3189c70de399b31ff",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/11_full.md",
+    "corpus_id": 11
+  },
+  {
+    "path": "11_global_adult_digital_infrastructure.md",
+    "bytes": 10248,
+    "sha256": "d5babefcf3fff0f1aa99ba1d5f7ace8fb70e3ed0a909708ae7798a3b8790ced8",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/11_global_adult_digital_infrastructure.md",
+    "corpus_id": 11
+  },
+  {
+    "path": "12_full.md",
+    "bytes": 61464,
+    "sha256": "90fe2550b99728f2238945756cfdb93fbd10a5ff45607b14afb4e1e920d05507",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/12_full.md",
+    "corpus_id": 12
+  },
+  {
+    "path": "12_global_finance_forensic_architecture.md",
+    "bytes": 9914,
+    "sha256": "ada9b0e81c120628582bd1c73d1a13a1fd2ca58dc7adddc8f3ac31f09c311311",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/12_global_finance_forensic_architecture.md",
+    "corpus_id": 12
+  },
+  {
+    "path": "13_full.md",
+    "bytes": 824379,
+    "sha256": "a2cc8c3ffae1321a179e1082343f97a77c4ad700fa21f49960e6515d95fe9069",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/13_full.md",
+    "corpus_id": 13
+  },
+  {
+    "path": "13_global_nc3_early_warning_master_dossier.md",
+    "bytes": 10974,
+    "sha256": "6b32eca3d74281c2648aff9ef62024776d25bd46e636c3727a85b1c1d9724f57",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/13_global_nc3_early_warning_master_dossier.md",
+    "corpus_id": 13
+  },
+  {
+    "path": "14_full.md",
+    "bytes": 275989,
+    "sha256": "83c7dd437236d892bd31d671a6a83c79a48490ef705162310f7b5a0a5177d08f",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/14_full.md",
+    "corpus_id": 14
+  },
+  {
+    "path": "14_global_think_tanks_causal_dossier.md",
+    "bytes": 13718,
+    "sha256": "5290abb59ccb8ed408447791fa7c3ac8ec8a60fd959d8d34bf31e7fcd2ada1c3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/14_global_think_tanks_causal_dossier.md",
+    "corpus_id": 14
+  },
+  {
+    "path": "15_full.md",
+    "bytes": 201798,
+    "sha256": "9c5579367e0712a6604a9d5e87f66362a04865a8b7eaf3688344e2284e714c24",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/15_full.md",
+    "corpus_id": 15
+  },
+  {
+    "path": "15_global_subterranean_infrastructure_audit.md",
+    "bytes": 9072,
+    "sha256": "584d2e9627fd3ce1143dd1fbe49bc2b5deaf73cbdecc56e2459fdbe55b9f9216",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/15_global_subterranean_infrastructure_audit.md",
+    "corpus_id": 15
+  },
+  {
+    "path": "16_full.md",
+    "bytes": 38281,
+    "sha256": "dbb0df3af31d08ab8c3a4e5aca855b639f3487cb0143d1695e6d5ff404c25592",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/16_full.md",
+    "corpus_id": 16
+  },
+  {
+    "path": "16_inexhaustible_energy_sources.md",
+    "bytes": 5901,
+    "sha256": "2221b87a2560485b535d42ea1d48e78803e557d256869acd4ddf508beeb5f4a6",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/16_inexhaustible_energy_sources.md",
+    "corpus_id": 16
+  },
+  {
+    "path": "17_full.md",
+    "bytes": 35506,
+    "sha256": "fed87696ce8b89e25087319a7003a0a834c93227b5bd734c38ca59386dd104b9",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/17_full.md",
+    "corpus_id": 17
+  },
+  {
+    "path": "17_license_gplv3.md",
+    "bytes": 3914,
+    "sha256": "8912ace1dfdb99653fca36108236889a60956969cbddc1b5bc85bcee89880954",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/17_license_gplv3.md",
+    "corpus_id": 17
+  },
+  {
+    "path": "18_full.md",
+    "bytes": 28149,
+    "sha256": "decdbb89562defaad20cdcc5247dcf14390b9df611f5149e5e3dae9d1453b784",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/18_full.md",
+    "corpus_id": 18
+  },
+  {
+    "path": "18_opm_evidence_capture_architecture.md",
+    "bytes": 5226,
+    "sha256": "28a014b298750dce1b22f98062dc36d093607613a78d1fc2fa2574e6f5350c13",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/18_opm_evidence_capture_architecture.md",
+    "corpus_id": 18
+  },
+  {
+    "path": "19_full.md",
+    "bytes": 122861,
+    "sha256": "705d37c98186fdfcc5b0fb71d7210f6c40fa0b6710b4e0121d733d7985b6165a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/19_full.md",
+    "corpus_id": 19
+  },
+  {
+    "path": "19_offshore_network_forensic_audit.md",
+    "bytes": 9481,
+    "sha256": "082c3bc3dcedd04baf828125e427dae5729d08b8519d8d1e189616f808f42754",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/19_offshore_network_forensic_audit.md",
+    "corpus_id": 19
+  },
+  {
+    "path": "2026_Sovereign_Governance_Causal_Data_Room.pdf",
+    "bytes": 1769698,
+    "sha256": "8993e227a4ce64f95a07aef4d139817aae65daf6b60d4d5f05a91a8427a5f7bc",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/2026_Sovereign_Governance_Causal_Data_Room.pdf",
+    "corpus_id": 1
+  },
+  {
+    "path": "20_full.md",
+    "bytes": 623,
+    "sha256": "af5ea24776d23d43f6a753fd5ae2423af4517632ea9f75cfab0944fcbcbdfea3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/20_full.md",
+    "corpus_id": 20
+  },
+  {
+    "path": "20_readme_repository_entrypoint.md",
+    "bytes": 2859,
+    "sha256": "df73aeac25147931174ffcbfb5da3892a16ac2116a49e4ace057aeb1a767b8a4",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/20_readme_repository_entrypoint.md",
+    "corpus_id": 20
+  },
+  {
+    "path": "21_full.md",
+    "bytes": 158061,
+    "sha256": "ce192a122b831177b57552f61c2d0f9305f15b010c2345cf2a8de364e6512f2e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/21_full.md",
+    "corpus_id": 21
+  },
+  {
+    "path": "21_scottish_rite_global_infrastructure_audit.md",
+    "bytes": 9045,
+    "sha256": "935a1f12adc6ba23c1217508933af1171b2e17f3ad04bd1df89185a30a904c33",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/21_scottish_rite_global_infrastructure_audit.md",
+    "corpus_id": 21
+  },
+  {
+    "path": "22_full.md",
+    "bytes": 233488,
+    "sha256": "a5978a2937462de7077ece33f08d630c9dd8ef42be40cfa59f7479fca31b558f",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/22_full.md",
+    "corpus_id": 22
+  },
+  {
+    "path": "22_securities_clearing_sifmu_audit.md",
+    "bytes": 13307,
+    "sha256": "2db43e185c60969f5b93abcfedb769d37f8c0ba793c9cce3e7a99deaa61d73e6",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/22_securities_clearing_sifmu_audit.md",
+    "corpus_id": 22
+  },
+  {
+    "path": "23_full.md",
+    "bytes": 266089,
+    "sha256": "a674c069d7562ea9e8c44d0c09b20316134695aeda04f2cddc16bc21023fbc29",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/23_full.md",
+    "corpus_id": 23
+  },
+  {
+    "path": "23_sovereign_audit_strap_sap_china.md",
+    "bytes": 9450,
+    "sha256": "5085ade20d24545b3ecc82c71673f016aa3e1b3678debe975a4962a894d50ed6",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/23_sovereign_audit_strap_sap_china.md",
+    "corpus_id": 23
+  },
+  {
+    "path": "24_full.md",
+    "bytes": 396327,
+    "sha256": "58e86652e1bbc2c679aef1bf8561079ebad2e66e2ab77ccb021efc0baa0a0a58",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/24_full.md",
+    "corpus_id": 24
+  },
+  {
+    "path": "24_state_corporate_crime_economy_dossier.md",
+    "bytes": 14499,
+    "sha256": "27b91ea7820b31c3c73a1ce2ef51190777fdefde445bb77923498beaff56c303",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/24_state_corporate_crime_economy_dossier.md",
+    "corpus_id": 24
+  },
+  {
+    "path": "25_full.md",
+    "bytes": 113841,
+    "sha256": "e4a4fa23de3d44c9bd7108d951f1ebbf319c00c6783bcb642419191ac8e3d01d",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/25_full.md",
+    "corpus_id": 25
+  },
+  {
+    "path": "25_swiss_quantum_blockchain_vault_analysis.md",
+    "bytes": 4155,
+    "sha256": "368946814ceb81f7d6f25207acab68ae0ecfd9ea781a6c556e7296cab01e296a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/25_swiss_quantum_blockchain_vault_analysis.md",
+    "corpus_id": 25
+  },
+  {
+    "path": "26_full.md",
+    "bytes": 64358,
+    "sha256": "0c140dfd12cd75df2e328e3876aa490635a2ec17ea5906b3020ebcd25fab6520",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/26_full.md",
+    "corpus_id": 26
+  },
+  {
+    "path": "26_synthetic_deficit_resource_management.md",
+    "bytes": 8240,
+    "sha256": "77e3606516942abdb3d14eb4874ad262ddd338a01655a5b5571e433f71bc7b5a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/26_synthetic_deficit_resource_management.md",
+    "corpus_id": 26
+  },
+  {
+    "path": "27_full.md",
+    "bytes": 178269,
+    "sha256": "e781eebae1ef92d24541fae4b0998df66835961d83c6aa0bbf2a26307e2749b1",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/27_full.md",
+    "corpus_id": 27
+  },
+  {
+    "path": "27_three_chokepoint_sovereign_corporate_nexus.md",
+    "bytes": 11304,
+    "sha256": "5640ef87d88f8371943499365b3943d3ebe001c711a8abdc2ead5471986662f9",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/27_three_chokepoint_sovereign_corporate_nexus.md",
+    "corpus_id": 27
+  },
+  {
+    "path": "28_full.md",
+    "bytes": 82996,
+    "sha256": "8f2e6c0a36cdc84ce2a72ded15ed7abe9d32e68909bf3161a70f0b5ca7f93fa4",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/28_full.md",
+    "corpus_id": 28
+  },
+  {
+    "path": "28_us_national_security_enclave_sap_scif.md",
+    "bytes": 8290,
+    "sha256": "a40a60920e77a53cdd129404a2dca6a8c76db7c898b37272c990fae25e584c7e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/28_us_national_security_enclave_sap_scif.md",
+    "corpus_id": 28
+  },
+  {
+    "path": "29_full.md",
+    "bytes": 91654,
+    "sha256": "e397d6b90dd70a45e3121a5157fe96c0482d85014d26345b0a9e2822cf3f619e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/29_full.md",
+    "corpus_id": 29
+  },
+  {
+    "path": "29_virological_and_pathogen_biosecurity_audit.md",
+    "bytes": 6545,
+    "sha256": "167f0d43ba562585eaa29f80e9cc6c1e3f30e6dc5adf1533b5aad6a2b18813d5",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/29_virological_and_pathogen_biosecurity_audit.md",
+    "corpus_id": 29
+  },
+  {
+    "path": "30_full.md",
+    "bytes": 85452,
+    "sha256": "b39a19433eaff388960318085582da500e395c8ea7e4ed84e6b0ed49d82d8917",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/30_full.md",
+    "corpus_id": 30
+  },
+  {
+    "path": "30_wef_davos_governance_causal_dossier.md",
+    "bytes": 14828,
+    "sha256": "d8582c474c37572ed5e13786c5c192e36be0766d928ba7f88dcdc2a0872a4411",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/30_wef_davos_governance_causal_dossier.md",
+    "corpus_id": 30
+  },
+  {
+    "path": "31_biodefense_revision_report.md",
+    "bytes": 5409,
+    "sha256": "e07d1ace169bf8924bf16df04aaaa915123c89c705a07bc40a64d3cb1649e976",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/31_biodefense_revision_report.md",
+    "corpus_id": 31
+  },
+  {
+    "path": "31_full.md",
+    "bytes": 64850,
+    "sha256": "3eb38d4d2451ea8b152d845982a3f88de89f56cd754a8a8c8b37a2af280b5335",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/31_full.md",
+    "corpus_id": 31
+  },
+  {
+    "path": "AUDITS_DB.sqlite",
+    "bytes": 180224,
+    "sha256": "ffdfd04cd3b8844e0fe5cdbab51e83f556499c81665efb559bb7697f7fc82769",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/AUDITS_DB.sqlite"
+  },
+  {
+    "path": "Alphabet_Global_Ecosystem_Governance_Antitrust_Causal_Dossier_2026 (2).pdf",
+    "bytes": 1272431,
+    "sha256": "ecfe3e4e81ca877e99027916ff13c6f239462327b6bc438be695a20ec1ad8efc",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Alphabet_Global_Ecosystem_Governance_Antitrust_Causal_Dossier_2026%20%282%29.pdf",
+    "corpus_id": 2
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 1370,
+    "sha256": "0b8816b07e777f3bfc796818ed3bfb7ca0e169211e55a8d14a7b8d5c54a2db58",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/CITATION.cff"
+  },
+  {
+    "path": "Cross-Border Payment Systems Audit.pdf",
+    "bytes": 453668,
+    "sha256": "e66c39da929f630b5d3c7e7bc32a6d070c6ae43f82ea17cfa763f6027ffc63be",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Cross-Border%20Payment%20Systems%20Audit.pdf",
+    "corpus_id": 3
+  },
+  {
+    "path": "DOGE Infrastructure, Telemetry, and Regulatory Forensic Audit (2025–2026)-1.pdf",
+    "bytes": 968247,
+    "sha256": "6fc3066cd1e1f3ab48f702117e06a07f7732c5b558c3cd6150fb7f70ba170a1f",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/DOGE%20Infrastructure%2C%20Telemetry%2C%20and%20Regulatory%20Forensic%20Audit%20%282025%E2%80%932026%29-1.pdf",
+    "corpus_id": 4
+  },
+  {
+    "path": "Davos_Within_Davos_Wallenberg_Causal_Dossier_2026.pdf",
+    "bytes": 1372776,
+    "sha256": "d8fb8072fd9ff2b0f686c8e37014669318ebe3b0f19839fe5a789e2646b306af",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Davos_Within_Davos_Wallenberg_Causal_Dossier_2026.pdf",
+    "corpus_id": 5
+  },
+  {
+    "path": "ENEWETAK_43_NUCLEAR_DETONATIONS_DETERMINISTIC_FORENSIC_DOSSIER.pdf",
+    "bytes": 936839,
+    "sha256": "698b79b649a6fcc89cd0b7fb0d425eb850b89894476422675f7fdfd4d6d17388",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/ENEWETAK_43_NUCLEAR_DETONATIONS_DETERMINISTIC_FORENSIC_DOSSIER.pdf",
+    "corpus_id": 6
+  },
+  {
+    "path": "Forensic Audit and Architectural Analysis of the US Constitution-1.pdf",
+    "bytes": 657904,
+    "sha256": "34fc04fd5db7c71b067e1e3ffa03dc1e53c7f4d5efe2e939f2a642deb70ba114",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Forensic%20Audit%20and%20Architectural%20Analysis%20of%20the%20US%20Constitution-1.pdf",
+    "corpus_id": 7
+  },
+  {
+    "path": "Forensic Infrastructure and Corporate Audit.pdf",
+    "bytes": 488366,
+    "sha256": "76055de290dbf4c30c6b8d35560f49c4a677692f74f7b94c3b2e673c17acd863",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Forensic%20Infrastructure%20and%20Corporate%20Audit.pdf",
+    "corpus_id": 8
+  },
+  {
+    "path": "Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf",
+    "bytes": 1002074,
+    "sha256": "d2c60ba8708eb9648165eafc0df575b534d5ca1602acb8203ec0b305f1ca0af5",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf",
+    "corpus_id": 9
+  },
+  {
+    "path": "Genocide.pdf",
+    "bytes": 650987,
+    "sha256": "135100b790c055daf83e50c63336fdb1a12f1cc5b0bdbec8695edadcc58d0ebc",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Genocide.pdf",
+    "corpus_id": 10
+  },
+  {
+    "path": "Global Adult Digital Infrastructure.pdf",
+    "bytes": 693878,
+    "sha256": "c7eaeeaa9f5eb990bd297debbf38fd64e3745e24f746daeb7bf025447892457f",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Global%20Adult%20Digital%20Infrastructure.pdf",
+    "corpus_id": 11
+  },
+  {
+    "path": "Global Finance.pdf",
+    "bytes": 1343884,
+    "sha256": "61ada61d1bf5e400b3086c8974a82b1241f23c325a7c816b3a978de6728c7fdb",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Global%20Finance.pdf",
+    "corpus_id": 12
+  },
+  {
+    "path": "Global Nc3 Early Warning And Strategic Deterrence Master Dossier.pdf",
+    "bytes": 8365831,
+    "sha256": "bd28556a4693d7519fe5868617450d10d8daa0beb58ac6a42fc2663e8007a659",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Global%20Nc3%20Early%20Warning%20And%20Strategic%20Deterrence%20Master%20Dossier.pdf",
+    "corpus_id": 13
+  },
+  {
+    "path": "Global Think Tanks Causal Dossier (1).pdf",
+    "bytes": 3181376,
+    "sha256": "d17c8a0e7c8226a243af235bc45e26d2a1ff1dbd0569adf3caa8edc2b0acb4e2",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Global%20Think%20Tanks%20Causal%20Dossier%20%281%29.pdf",
+    "corpus_id": 14
+  },
+  {
+    "path": "Global_Subterranean_Infrastructure_Technical_Audit.pdf",
+    "bytes": 2012409,
+    "sha256": "66e1047810321c1f4ab7f4323b1dc5c9e2e63982f59d06394e4d853f5b52503b",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Global_Subterranean_Infrastructure_Technical_Audit.pdf",
+    "corpus_id": 15
+  },
+  {
+    "path": "INDEX.json",
+    "bytes": 25467,
+    "sha256": "57982762a46b2c8dd25d38c0fca8cbeb574a56d933f04f435c3bc269b410fd92",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/INDEX.json"
+  },
+  {
+    "path": "Inexhaustible Energy Sources.pdf",
+    "bytes": 406655,
+    "sha256": "8f026ec40343335a24e37d8988c1c8fe015514ae71612d4c3401e7debc36164d",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Inexhaustible%20Energy%20Sources.pdf",
+    "corpus_id": 16
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/LICENSE",
+    "corpus_id": 17
+  },
+  {
+    "path": "MANIFEST.sha256",
+    "bytes": 6276,
+    "sha256": "6aaece2b484ea7d07316587272fba49d0c8e3ede3804c21b3cf5c60c350c40a3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/MANIFEST.sha256"
+  },
+  {
+    "path": "Makefile",
+    "bytes": 715,
+    "sha256": "63ff30cf1db13aeb7ff50aa61c3e529ba404332c79380d4cdcf6966f2a0eb0cc",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Makefile"
+  },
+  {
+    "path": "OPM_Evidence_Capture_Architecture (3).pdf",
+    "bytes": 842403,
+    "sha256": "fbd86fbd066437dab66788701f0b1e4d52df3d814c5f77e293f4c5d886dac3dd",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/OPM_Evidence_Capture_Architecture%20%283%29.pdf",
+    "corpus_id": 18
+  },
+  {
+    "path": "Offshore Network Forensic Audit-1.pdf",
+    "bytes": 1214423,
+    "sha256": "3cedac3c44d45a581c15db7c80ff4ce24b1b5f3bd0acea1c4580caba0d4538f1",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Offshore%20Network%20Forensic%20Audit-1.pdf",
+    "corpus_id": 19
+  },
+  {
+    "path": "Pentagon DOD audit(Dec2026).pdf",
+    "bytes": 661482,
+    "sha256": "bf162cf3c13f10737207ff925ad441c5ff20e74ce25613056a72a84cd97096fc",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Pentagon%20DOD%20audit%28Dec2026%29.pdf"
+  },
+  {
+    "path": "Pentagon_FY2026_Full_Spectrum_Forensic_Audit.md",
+    "bytes": 54834,
+    "sha256": "460ef7c30157dace5b408363e6d149e81711556f426070be5cc91c1474fe52a0",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Pentagon_FY2026_Full_Spectrum_Forensic_Audit.md"
+  },
+  {
+    "path": "Pentagon_FY2026_Full_Spectrum_Forensic_Audit_Package.zip",
+    "bytes": 69935,
+    "sha256": "bc34a16fc6ef9ac60b86731068dc9c913108b5aee40f8fbd979236fd39417715",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Pentagon_FY2026_Full_Spectrum_Forensic_Audit_Package.zip"
+  },
+  {
+    "path": "README.md",
+    "bytes": 13933,
+    "sha256": "e3555da6e5a88c3550ee37150c7bed8d391ed460d83c01d83e7ca3f3ca717dc3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/README.md"
+  },
+  {
+    "path": "SHA256SUMS.txt",
+    "bytes": 1605,
+    "sha256": "73c57a3a97780e0595885ccc3bbcf4ea4562ed0225a88ede5edd4cf13b4fcda3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/SHA256SUMS.txt"
+  },
+  {
+    "path": "Scottish Rite Global Infrastructure Audit-4.pdf",
+    "bytes": 1626133,
+    "sha256": "286815c16e84fb617571ee66d55d88e4cd7a4f663fa544657a4d61d044ae6454",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Scottish%20Rite%20Global%20Infrastructure%20Audit-4.pdf",
+    "corpus_id": 21
+  },
+  {
+    "path": "Securities Clearing And SIFMU Audit (Complete Merged Master Edition)-3.pdf",
+    "bytes": 1692870,
+    "sha256": "226c67296260ddc2bd27d99a739cf7a1cadbef3f9a56f485f5dc3fa137887c5c",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Securities%20Clearing%20And%20SIFMU%20Audit%20%28Complete%20Merged%20Master%20Edition%29-3.pdf",
+    "corpus_id": 22
+  },
+  {
+    "path": "Sovereign_Audit_STRAP_SAP_China_Major_Projects.pdf",
+    "bytes": 6236450,
+    "sha256": "d86b995705adf12daee3371950119b085e83365a83c6603f96192eb840a8548f",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Sovereign_Audit_STRAP_SAP_China_Major_Projects.pdf",
+    "corpus_id": 23
+  },
+  {
+    "path": "State_Corporate_Crime_Economy_Dossier_2026-10-10-2.pdf",
+    "bytes": 4195694,
+    "sha256": "81650b008ab494044ec7ba4dd2ac704f37126a1ded7045a1fc980a4af7d68d36",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/State_Corporate_Crime_Economy_Dossier_2026-10-10-2.pdf",
+    "corpus_id": 24
+  },
+  {
+    "path": "Swiss Quantum Blockchain Vault Analysis.pdf",
+    "bytes": 2905471,
+    "sha256": "b527587b698a680bb0f5986f17cc91112fd45de9a19289f1bb15633374c09301",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Swiss%20Quantum%20Blockchain%20Vault%20Analysis.pdf",
+    "corpus_id": 25
+  },
+  {
+    "path": "Synthetic deficite and resource management.pdf",
+    "bytes": 372009,
+    "sha256": "a5ec3ccf88602f0de39c6789f8486d684fcd103bb20ce465275a2dc8a95df470",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Synthetic%20deficite%20and%20resource%20management.pdf",
+    "corpus_id": 26
+  },
+  {
+    "path": "Three-Chokepoint Sovereign & Corporate Nexus.pdf",
+    "bytes": 1746089,
+    "sha256": "f36427b0f58b63c27551e165965ec0c5b9522f219320ebe0f03f766d675dd8e6",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Three-Chokepoint%20Sovereign%20%26%20Corporate%20Nexus.pdf",
+    "corpus_id": 27
+  },
+  {
+    "path": "US_National_Security_Enclave_SAP_SCIF_Engineering_and_Causal_Audit (1).pdf",
+    "bytes": 1182175,
+    "sha256": "d7e86ce995453071f7b169ab0b8e2f34b42e1006941ce07f5f17b908fb8f5e08",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/US_National_Security_Enclave_SAP_SCIF_Engineering_and_Causal_Audit%20%281%29.pdf",
+    "corpus_id": 28
+  },
+  {
+    "path": "Virological and Patogen.pdf",
+    "bytes": 671775,
+    "sha256": "46c191fbbd2f0ff7112805263aa57197345b284d82928b1df2d2873c6e7b1efe",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/Virological%20and%20Patogen.pdf",
+    "corpus_id": 29
+  },
+  {
+    "path": "WEF_Davos_Governance_Causal_Dossier_2026.pdf",
+    "bytes": 1130161,
+    "sha256": "ef1cb5d88ad1cfd7e76f09a5c4e5a4048d3c12d38be8ef9f748d9b7f65b96987",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/WEF_Davos_Governance_Causal_Dossier_2026.pdf",
+    "corpus_id": 30
+  },
+  {
+    "path": "agency_097_budgetary_resources.json",
+    "bytes": 9404,
+    "sha256": "16fb012fcbebcf7c4a400f13f4aa863d117ef447f36dec08611e855bd4a8f6f8",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/agency_097_budgetary_resources.json"
+  },
+  {
+    "path": "agency_097_discrepancies_p12.json",
+    "bytes": 198,
+    "sha256": "d8f63905692e688730d49b57f6d2ac35efbd75cbfb2ab660ce15c4b8ab4805a6",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/agency_097_discrepancies_p12.json"
+  },
+  {
+    "path": "agency_097_overview_p12.json",
+    "bytes": 9062,
+    "sha256": "8d3f0dbab9d71d0371b53801c118fce1c4c0ed389eaf40be43a7b123d3ec1c40",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/agency_097_overview_p12.json"
+  },
+  {
+    "path": "biodefense-revision-report.docx",
+    "bytes": 42051,
+    "sha256": "782df26ac748e35c8a05afacc62f379880d77655ede49fd740d171dca5686912",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/biodefense-revision-report.docx",
+    "corpus_id": 31
+  },
+  {
+    "path": "build_11_tables_from_primary_sources.py",
+    "bytes": 48095,
+    "sha256": "cde7b3299c3f0418198345f41911b8c7ad548411f41295cebe89ea87678921d1",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/build_11_tables_from_primary_sources.py"
+  },
+  {
+    "path": "corpus_triplets.jsonl",
+    "bytes": 165418,
+    "sha256": "8d940cd00992a7304976644ceeb6e65b042151980979a9b2c02062938a487f23",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/corpus_triplets.jsonl",
+    "records": 289
+  },
+  {
+    "path": "croissant_metadata.json",
+    "bytes": 19053,
+    "sha256": "bf921649157137d064d2942b25f6bac4ac236ff9fcf2d772f25a246821de2814",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/croissant_metadata.json"
+  },
+  {
+    "path": "documentcloud_annotations.json",
+    "bytes": 47551,
+    "sha256": "078fdad52f71b8fa8f5d77a1db80a91cbae5e4c151241a5c16c5e09a59c8eda3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/documentcloud_annotations.json"
+  },
+  {
+    "path": "dow_fy2026_audit_complete.zip",
+    "bytes": 104424,
+    "sha256": "f7c8144c1cc3a20445072d7b7696bfd5d428bdd66f007e52e30770e58544d9df",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/dow_fy2026_audit_complete.zip"
+  },
+  {
+    "path": "dow_fy2026_audit_schema.sql",
+    "bytes": 13224,
+    "sha256": "a36f61bff2f9fa62a8ec4ae5ffb9083a5b6d73775cddb9dd53eab8177b1e7a2b",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/dow_fy2026_audit_schema.sql"
+  },
+  {
+    "path": "dow_fy2026_audit_sqlite_schema.sql",
+    "bytes": 13184,
+    "sha256": "90af5455c56719b55d87d337b52d2ef831eb2c09d27a6a61f553e5a477f1a0dc",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/dow_fy2026_audit_sqlite_schema.sql"
+  },
+  {
+    "path": "extract_dow_fy2026_sources.py",
+    "bytes": 14897,
+    "sha256": "95d3fe61dcdc28210c5ad1b51683b85be91e6bc00f30f5ead1f3badd7c176fa0",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/extract_dow_fy2026_sources.py"
+  },
+  {
+    "path": "extracted_monetary_claims.csv",
+    "bytes": 1647,
+    "sha256": "924a280db9459b8865be065b7576bca277e772f11e4d719c9d29d2c601f9b412",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/extracted_monetary_claims.csv",
+    "columns": [
+      "source_key",
+      "page",
+      "line",
+      "amount_usd",
+      "raw_match",
+      "context",
+      "citation"
+    ],
+    "records": 9
+  },
+  {
+    "path": "extracted_tas_references.csv",
+    "bytes": 101,
+    "sha256": "7c93c4484e761d281bef25da96df5e96b7bc5c9f674f8734f7c9378bcb7cdc39",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/extracted_tas_references.csv",
+    "columns": [
+      "source_key",
+      "page",
+      "line",
+      "tas_code",
+      "agency_identifier",
+      "main_account_code",
+      "sub_account_code",
+      "context",
+      "citation"
+    ],
+    "records": 0
+  },
+  {
+    "path": "federal_accounts_097.json",
+    "bytes": 31358,
+    "sha256": "81328b3fad66fb6224165b140654fa35db717de1d6a5429d0f986251e43897bd",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/federal_accounts_097.json"
+  },
+  {
+    "path": "followthemoney_entities.jsonl",
+    "bytes": 82436,
+    "sha256": "6740f0f5e36039c31eca872158234876941ea47a117bc71ee507602d5b128f46",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/followthemoney_entities.jsonl",
+    "records": 207
+  },
+  {
+    "path": "gao_27_108941_tables.json",
+    "bytes": 4541,
+    "sha256": "53f6320fcaabac5ccded61b26b5cb50f6446c964bfcfdf68ae7ac26cc549aff3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/gao_27_108941_tables.json"
+  },
+  {
+    "path": "grounding_audit_receipt.json",
+    "bytes": 10849,
+    "sha256": "344915e9ad785722326aaad3b67a0ece99bfef1dae00247a719a4888031de5b3",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/grounding_audit_receipt.json"
+  },
+  {
+    "path": "indexnow_payload.json",
+    "bytes": 5226,
+    "sha256": "e4480f666662cc2a42cd0bcdaf0224d82dd96a4bc6adaaa36acb15e364304e7b",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/indexnow_payload.json"
+  },
+  {
+    "path": "llms-full.txt",
+    "bytes": 42850,
+    "sha256": "ae336aff3b26a7d695445724191ea825d3451ed7f408eb05bda6965b6e9ba386",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/llms-full.txt"
+  },
+  {
+    "path": "llms.txt",
+    "bytes": 13785,
+    "sha256": "41fb68a00e64c78861c51a064a4df2237f74d3d0b6e5abb3e859aab8fd8391b1",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/llms.txt"
+  },
+  {
+    "path": "load_and_audit_11_tables.py",
+    "bytes": 22606,
+    "sha256": "c65dc4c7f7c4d8bb088efeabccd5a118681f642f7dd67fd41e61e2ced3255229",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/load_and_audit_11_tables.py"
+  },
+  {
+    "path": "orcid_works.json",
+    "bytes": 1369,
+    "sha256": "f27dcff2b7a5c9854fd417350be6eda64cd3e1c74f8fc594505158ce22f54fcc",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/orcid_works.json"
+  },
+  {
+    "path": "osf_and_ssrn_manifest.json",
+    "bytes": 6169,
+    "sha256": "cf5290646b6cf6df27a711f34afd80430f4bff87a6a20b9b7cf1b6d38d7533f5",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/osf_and_ssrn_manifest.json"
+  },
+  {
+    "path": "pentagon_fy2026_forensic_worm.db",
+    "bytes": 118784,
+    "sha256": "eea9c38ba4fc05a49d976e976d65b82ffdc3f8c17cd6c24cedd4e14784cc939a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/pentagon_fy2026_forensic_worm.db"
+  },
+  {
+    "path": "pentagon_fy2026_full_spectrum_forensic_audit (1).md",
+    "bytes": 53051,
+    "sha256": "f80e89f25d1a5dd2597ab3ea645f47d811e5b9c75a77d7997001275e2d3445eb",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/pentagon_fy2026_full_spectrum_forensic_audit%20%281%29.md"
+  },
+  {
+    "path": "prov_knowledge_graph.jsonld",
+    "bytes": 63197,
+    "sha256": "b110266c7d6523749f4519a2a18a73e48f76723c94dc35e51321b2854a4f75bb",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/prov_knowledge_graph.jsonld"
+  },
+  {
+    "path": "reconciliation_summary.json",
+    "bytes": 2279,
+    "sha256": "943d35bde354587663c8d3dd10dae4538578cb54dbc41eed11456cd20d8c85d8",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/reconciliation_summary.json"
+  },
+  {
+    "path": "run_cross_audit_and_verify.py",
+    "bytes": 12222,
+    "sha256": "febed831ef08cff824232de1c546a5c88d2981b0b216363fadddc22492f61938",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/run_cross_audit_and_verify.py"
+  },
+  {
+    "path": "sitemap_omnibus.xml",
+    "bytes": 8557,
+    "sha256": "cc91c562d13c6f30cb67822c283bd8fb010ef5d584d1287fa55bc59309e90c56",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/sitemap_omnibus.xml"
+  },
+  {
+    "path": "software_heritage_and_ia.json",
+    "bytes": 1298,
+    "sha256": "6d3408c244c417eaf8adabcadcfc1a5922e22d7076b737cbcfd72f587d5d8386",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/software_heritage_and_ia.json"
+  },
+  {
+    "path": "source_custody_manifest.json",
+    "bytes": 3971,
+    "sha256": "49fb2311b74c0812892714afa63ada2792325e0b00c8feb780044697efd85913",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/source_custody_manifest.json"
+  },
+  {
+    "path": "tfx_ffmia_fy27_indicators.json",
+    "bytes": 69707,
+    "sha256": "9315938602095538eafd8e99a20a506d924ccf46677f775b0a9dd2d082d12b86",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/tfx_ffmia_fy27_indicators.json"
+  },
+  {
+    "path": "tools/catalog.py",
+    "bytes": 7643,
+    "sha256": "dd552b014b6cc6187c43be1075ff0ad57cb5b3c5c3ab1d4cf8a01716c7b6c0c7",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/tools/catalog.py"
+  },
+  {
+    "path": "usaspending_097_budgetary_resources.json",
+    "bytes": 5572,
+    "sha256": "2b7c041213600d1dc752dc78f2cdb4b3ebe7009aeae05bf384ea969ac629a1fb",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/usaspending_097_budgetary_resources.json"
+  },
+  {
+    "path": "usaspending_097_discrepancies_p12.json",
+    "bytes": 140,
+    "sha256": "c777758169387bb9536c67fe7f4dcb138b27938ef907e8cf3b0a1463afee965a",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/usaspending_097_discrepancies_p12.json"
+  },
+  {
+    "path": "usaspending_097_federal_accounts.json",
+    "bytes": 24714,
+    "sha256": "ea0d072b5cfdf896c0f6226a2af39ff79a0c31c7dfde818579b25ee05aec0c9b",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/usaspending_097_federal_accounts.json"
+  },
+  {
+    "path": "usaspending_097_overview_p12.json",
+    "bytes": 7471,
+    "sha256": "4d1d388e79fceb4e7ca05da9ae9de4c5ed1760ad64fa63f9bb16d7dc8e2a6d3e",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/usaspending_097_overview_p12.json"
+  },
+  {
+    "path": "verification_receipt.json",
+    "bytes": 4868,
+    "sha256": "32601386bca174bc248081bcf5fec11f7a2ce5dba595120796de385222b28c41",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/verification_receipt.json"
+  },
+  {
+    "path": "vw_09_master_cross_table_reconciliation.csv",
+    "bytes": 2547,
+    "sha256": "1b0eb9599911c918f5f01322f08451b25369651ec62cefc9c2abc9f2635a8fd5",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/vw_09_master_cross_table_reconciliation.csv",
+    "columns": [
+      "component_opinion_id",
+      "component_name",
+      "fy2026_opinion_status",
+      "tas_id",
+      "tas_symbol",
+      "budgetary_resources_usd",
+      "obligated_amount_usd",
+      "fbwt_balance_usd",
+      "linked_mw_count",
+      "total_asset_at_risk_usd",
+      "total_unsupported_jv_usd",
+      "total_distortion_usd",
+      "active_cap_milestones"
+    ],
+    "records": 13
+  },
+  {
+    "path": "wikidata_quickstatements.qs",
+    "bytes": 1181,
+    "sha256": "f5e92365eea93bd74e668875e91e73beed276c3026d46f721bb56f63c5654203",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/wikidata_quickstatements.qs"
+  },
+  {
+    "path": "zenodo_datacite.json",
+    "bytes": 2402,
+    "sha256": "45c054296613c278f4c153b608251517820d9c13c9719399f84bc33b34c0f396",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/zenodo_datacite.json"
+  },
+  {
+    "path": "Форензик-Аудит Отчётности Министерства Войны.pdf",
+    "bytes": 374241,
+    "sha256": "430325109bb9d6ad519c34f582dd1bd0302208249d55a07581a9347ca859a44b",
+    "url": "https://raw.githubusercontent.com/Daothecreator/Deep-Black/main/%D0%A4%D0%BE%D1%80%D0%B5%D0%BD%D0%B7%D0%B8%D0%BA-%D0%90%D1%83%D0%B4%D0%B8%D1%82%20%D0%9E%D1%82%D1%87%D1%91%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%9C%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%B0%20%D0%92%D0%BE%D0%B9%D0%BD%D1%8B.pdf"
+  }
+]

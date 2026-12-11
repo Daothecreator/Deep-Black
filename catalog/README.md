@@ -1,0 +1,37 @@
+# Deep Black source concordance
+
+Each number links the historical record to the current checkout. Item 20 documents an extraction gap.
+
+ID | Research domain | Source | Analysis | Text
+---|---|---|---|---
+01 | Corporate Governance & Wholesale Monetary Infrastructure | [Original](../2026_Sovereign_Governance_Causal_Data_Room.pdf) | [Dossier](../01_sovereign_governance_causal_data_room.md) | [Mirror](../01_full.md)
+02 | Antitrust Litigation & Hyperscaler Governance | [Original](../Alphabet_Global_Ecosystem_Governance_Antitrust_Causal_Dossier_2026%20%282%29.pdf) | [Dossier](../02_alphabet_global_ecosystem_antitrust.md) | [Mirror](../02_full.md)
+03 | Cross-Border Payments & Monetary Plumbing | [Original](../Cross-Border%20Payment%20Systems%20Audit.pdf) | [Dossier](../03_cross_border_payment_systems_audit.md) | [Mirror](../03_full.md)
+04 | Federal IT Telemetry & Administrative Law | [Original](../DOGE%20Infrastructure%2C%20Telemetry%2C%20and%20Regulatory%20Forensic%20Audit%20%282025%E2%80%932026%29-1.pdf) | [Dossier](../04_doge_infrastructure_telemetry_audit.md) | [Mirror](../04_full.md)
+05 | Dynastic Industrial Governance & Nordic Capital Interlocks | [Original](../Davos_Within_Davos_Wallenberg_Causal_Dossier_2026.pdf) | [Dossier](../05_davos_within_davos_wallenberg.md) | [Mirror](../05_full.md)
+06 | Radiological Forensics & Nuclear Legacy Remediation | [Original](../ENEWETAK_43_NUCLEAR_DETONATIONS_DETERMINISTIC_FORENSIC_DOSSIER.pdf) | [Dossier](../06_enewetak_43_nuclear_detonations.md) | [Mirror](../06_full.md)
+07 | Constitutional Architecture & Legal History | [Original](../Forensic%20Audit%20and%20Architectural%20Analysis%20of%20the%20US%20Constitution-1.pdf) | [Dossier](../07_us_constitution_forensic_audit.md) | [Mirror](../07_full.md)
+08 | Corporate Formation, Routing Fabrics & Monetary Settlement | [Original](../Forensic%20Infrastructure%20and%20Corporate%20Audit.pdf) | [Dossier](../08_forensic_infrastructure_corporate_audit.md) | [Mirror](../08_full.md)
+09 | Intelligence Oversight Statutes & G7 Governance | [Original](../Gang_of_Eight_2026_and_G7_Systemic_Statutory_Dossier.pdf) | [Dossier](../09_gang_of_eight_and_g7_statutory_dossier.md) | [Mirror](../09_full.md)
+10 | International Humanitarian Law & Historical Atrocity Forensics | [Original](../Genocide.pdf) | [Dossier](../10_genocide_historical_dynamics.md) | [Mirror](../10_full.md)
+11 | Digital Payment Chokepoints & Platform Liability | [Original](../Global%20Adult%20Digital%20Infrastructure.pdf) | [Dossier](../11_global_adult_digital_infrastructure.md) | [Mirror](../11_full.md)
+12 | Macroprudential Finance & Monetary Architecture | [Original](../Global%20Finance.pdf) | [Dossier](../12_global_finance_forensic_architecture.md) | [Mirror](../12_full.md)
+13 | Nuclear Command Control (NC3) & Strategic Deterrence | [Original](../Global%20Nc3%20Early%20Warning%20And%20Strategic%20Deterrence%20Master%20Dossier.pdf) | [Dossier](../13_global_nc3_early_warning_master_dossier.md) | [Mirror](../13_full.md)
+14 | Policy Think Tanks & Institutional Funding Interlocks | [Original](../Global%20Think%20Tanks%20Causal%20Dossier%20%281%29.pdf) | [Dossier](../14_global_think_tanks_causal_dossier.md) | [Mirror](../14_full.md)
+15 | Hardened Subterranean & Continuity-of-Government Infrastructure | [Original](../Global_Subterranean_Infrastructure_Technical_Audit.pdf) | [Dossier](../15_global_subterranean_infrastructure_audit.md) | [Mirror](../15_full.md)
+16 | Planetary Energy Physics & Post-Scarcity Engineering | [Original](../Inexhaustible%20Energy%20Sources.pdf) | [Dossier](../16_inexhaustible_energy_sources.md) | [Mirror](../16_full.md)
+17 | Open-Source Licensing & Public Verifiability | [Original](../LICENSE) | [Dossier](../17_license_gplv3.md) | [Mirror](../17_full.md)
+18 | Forensic E-Discovery & Federal Personnel Telemetry | [Original](../OPM_Evidence_Capture_Architecture%20%283%29.pdf) | [Dossier](../18_opm_evidence_capture_architecture.md) | [Mirror](../18_full.md)
+19 | Offshore Financial Conduits & Maritime Registries | [Original](../Offshore%20Network%20Forensic%20Audit-1.pdf) | [Dossier](../19_offshore_network_forensic_audit.md) | [Mirror](../19_full.md)
+20 | Repository Entry-Point & Documentation | Historical gap | [Dossier](../20_readme_repository_entrypoint.md) | [Mirror](../20_full.md)
+21 | Fraternal Nonprofit Infrastructure & Endowment Audits | [Original](../Scottish%20Rite%20Global%20Infrastructure%20Audit-4.pdf) | [Dossier](../21_scottish_rite_global_infrastructure_audit.md) | [Mirror](../21_full.md)
+22 | Securities Clearing & SIFMU Systemic Risk | [Original](../Securities%20Clearing%20And%20SIFMU%20Audit%20%28Complete%20Merged%20Master%20Edition%29-3.pdf) | [Dossier](../22_securities_clearing_sifmu_audit.md) | [Mirror](../22_full.md)
+23 | Comparative Compartmented Security & State Mega-Projects | [Original](../Sovereign_Audit_STRAP_SAP_China_Major_Projects.pdf) | [Dossier](../23_sovereign_audit_strap_sap_china.md) | [Mirror](../23_full.md)
+24 | State-Corporate Enforcement Economy & Illicit Finance | [Original](../State_Corporate_Crime_Economy_Dossier_2026-10-10-2.pdf) | [Dossier](../24_state_corporate_crime_economy_dossier.md) | [Mirror](../24_full.md)
+25 | Post-Quantum Custody & Sovereign Vault Engineering | [Original](../Swiss%20Quantum%20Blockchain%20Vault%20Analysis.pdf) | [Dossier](../25_swiss_quantum_blockchain_vault_analysis.md) | [Mirror](../25_full.md)
+26 | Resource Economics & Artificial Scarcity Analysis | [Original](../Synthetic%20deficite%20and%20resource%20management.pdf) | [Dossier](../26_synthetic_deficit_resource_management.md) | [Mirror](../26_full.md)
+27 | Three-Chokepoint Sovereign & Corporate Nexus | [Original](../Three-Chokepoint%20Sovereign%20%26%20Corporate%20Nexus.pdf) | [Dossier](../27_three_chokepoint_sovereign_corporate_nexus.md) | [Mirror](../27_full.md)
+28 | National Security Enclaves, SAP & SCIF/TEMPEST Engineering | [Original](../US_National_Security_Enclave_SAP_SCIF_Engineering_and_Causal_Audit%20%281%29.pdf) | [Dossier](../28_us_national_security_enclave_sap_scif.md) | [Mirror](../28_full.md)
+29 | High-Containment Biosecurity & Pathogen Governance | [Original](../Virological%20and%20Patogen.pdf) | [Dossier](../29_virological_and_pathogen_biosecurity_audit.md) | [Mirror](../29_full.md)
+30 | Transnational Public-Private Governance (WEF / IBC) | [Original](../WEF_Davos_Governance_Causal_Dossier_2026.pdf) | [Dossier](../30_wef_davos_governance_causal_dossier.md) | [Mirror](../30_full.md)
+31 | Biodefence Facility Registry & Accountability Audit | [Original](../biodefense-revision-report.docx) | [Dossier](../31_biodefense_revision_report.md) | [Mirror](../31_full.md)
